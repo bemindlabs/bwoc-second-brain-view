@@ -1,0 +1,9 @@
+{
+  "_comment": "Copy to fleet.config.json (gitignored). Fleet topology (hosts/IPs/OS) is discovered live from `tailscale status` — only per-host ssh credentials live here. Keys are the tailscale short hostname (or full HostName, or tailscale IP); values are the ssh login user. Hosts without an entry are skipped during remote harvest, never guessed.",
+  "sshKey": "id_rsa",
+  "port": 30600,
+  "sshUsers": {
+    "my-linux-server": "root",
+    "my-macbook": "myuser"
+  }
+}

@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# TLS certs — CONTAINS PRIVATE KEY, never commit
+.certs/
+
+# generated data (rebuilt by scripts/harvest.mjs)
+src/data/graph.json
+src/data/changes.json
+
+# build output
+dist/
+
+# logs
+logs/
+*.log
+
+# env / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# fleet ssh creds — real host login users (topology itself is live from tailscale)
+fleet.config.json
+
+# os / editor
+.DS_Store
+*.swp
