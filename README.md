@@ -7,7 +7,7 @@
   <img alt="React" src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black">
   <img alt="Canvas" src="https://img.shields.io/badge/render-Canvas%202D%2F3D-orange">
   <img alt="No graph lib" src="https://img.shields.io/badge/dependencies-2-brightgreen">
-  <img alt="License" src="https://img.shields.io/badge/license-private-lightgrey">
+  <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
 </p>
 
 **Second Brain** auto-indexes everything happening across a fleet of machines —
